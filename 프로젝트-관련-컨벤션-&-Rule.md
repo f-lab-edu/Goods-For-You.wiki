@@ -27,6 +27,7 @@
 - 기능 개발은 `feature` 브랜치에서 진행하며, 브랜치명은 `feature/이슈번호-작업내용` 입니다.
 - 모든 `PR`은 리뷰어에게 `코드 리뷰`를 받아야만 합니다.
 - 리뷰어에게 `Approve`를 받아야 `Merge Pull Request`를 할 수 있습니다.
+- `Pull Request`는 코드 커버리지 70%를 넘겨야 합니다.
 
 ## Commit Rule
 
